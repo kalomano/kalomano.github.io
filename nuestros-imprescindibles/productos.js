@@ -1,4 +1,18 @@
-/* Añadiremos aquí los productos y enlaces de afiliado que me envíes. */
+/* Catálogo de Nuestros Imprescindibles.
+   Los enlaces se conservan exactamente como los ha facilitado el propietario. */
 window.PRODUCTS = [
-  // { name:"Nombre", category:"Hogar", description:"Descripción breve", url:"TU_ENLACE_AFILIADO", image:"assets/producto.webp", tag:"Favorito" }
+  {
+    name: "Imprescindible 1",
+    category: "Novedades",
+    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
+    url: "https://link.amazon/B00QiE6j1",
+    tag: "Nuevo"
+  },
+  {
+    name: "Imprescindible 2",
+    category: "Novedades",
+    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
+    url: "https://link.amazon/B07CNYXeZ",
+    tag: "Nuevo"
+  }
 ];
