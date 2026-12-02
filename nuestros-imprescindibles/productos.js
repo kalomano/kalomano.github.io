@@ -24,7 +24,7 @@ window.PRODUCTS = [
     name: "Maybelline Instant Age Rewind Eraser tono 122 Sand",
     category: "Maquillaje",
     description: "Corrector multiusos para la zona de las ojeras.",
-    url: "https://www.amazon.es/dp/B078GVH2XW?ar_srct=T1&creatorsDisableRedirect=true&ar_su=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB004Y9GY44%3Ftag%3Dnoonsponge-20%26creatorsDisableRedirect%3Dtrue&ar_mt=EXACT_MATCH&linkCode=sl2&tag=radardecapric-21&linkId=73410574bc33587484c3357045bc2abee2&gaOptInStatus=true&ref_=as_li_ss_tl&ascsubtag=srctok-77351dc93ea8134d&btn_type=ss&btn_ref=srctok-77351dc93ea8134d",
+    url: "https://www.amazon.es/dp/B078GVH2XW?ar_srct=T1&creatorsDisableRedirect=true&ar_su=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB004Y9GY44%3Ftag%3Dnoonsponge-20%26creatorsDisableRedirect%3Dtrue&ar_mt=EXACT_MATCH&linkCode=sl2&tag=radardecapric-21&linkId=73410574dda15484c3357045bc2abee2&gaOptInStatus=true&ref_=as_li_ss_tl&ascsubtag=srctok-77351dc93ea8134d&btn_type=ss&btn_ref=srctok-77351dc93ea8134d",
     image: "https://finalchoice.com.pk/cdn/shop/files/Maybelline-InstantAgeRewindEraserDarkCirclesTreatmentConcealer-122Sand.webp?v=1741088888",
     tag: "Recién añadido",
     addedAt: "2026-12-02T10:46:01+01:00"
