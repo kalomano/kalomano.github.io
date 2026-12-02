@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff5f7">
+<meta name="description" content="Nuestros Imprescindibles: productos bonitos, prácticos y útiles para el día a día.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nuestros Imprescindibles">
+<meta property="og:description" content="Pequeños hallazgos para hacerte el día más fácil.">
+<meta property="og:image" content="assets/logo.svg">
+<title>Nuestros Imprescindibles ♡</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<style>
+:root{--ink:#39262e;--muted:#806b73;--pink:#e85f8b;--pink2:#c83d70;--pale:#fff4f7;--line:#f1d8e1;--shadow:0 12px 34px rgba(111,44,71,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffafb;color:var(--ink);font:16px/1.5 "Avenir Next",Avenir,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}button,input{font:inherit}
+.top{padding:8px 14px;text-align:center;background:#f9dce6;color:#71364d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:10;background:rgba(255,250,251,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.head{width:min(1120px,calc(100% - 28px));min-height:72px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}.brand img{width:53px;height:53px;object-fit:contain;border-radius:50%}.brand b{display:block;font:700 1.05rem/1.1 Georgia,serif;letter-spacing:-.03em}.brand small{display:block;margin-top:4px;color:var(--muted);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:999px;background:var(--pink);color:white;text-decoration:none;font-size:.84rem;font-weight:800;box-shadow:0 5px 14px #c83d702b}
+.hero-wrap{padding:24px 14px 0}.hero{position:relative;overflow:hidden;width:min(1120px,100%);min-height:310px;margin:auto;padding:clamp(28px,6vw,62px);display:flex;align-items:center;border:1px solid #f4cfdb;border-radius:28px;background:radial-gradient(circle at 90% 20%,#ffffffc9 0 8%,transparent 8.5%),linear-gradient(120deg,#ffe8ef,#fff0f4 55%,#fbd8e4)}
+.hero:after{content:"♡";position:absolute;right:9%;bottom:-52px;color:#c83d701c;font:190px Georgia;transform:rotate(-15deg)}
+.copy{position:relative;z-index:1;max-width:620px}.eyebrow{color:var(--pink2);font-size:.72rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
+h1{margin:12px 0;font:700 clamp(2.2rem,6.3vw,4.2rem)/.99 Georgia,serif;letter-spacing:-.055em}h1 em{color:var(--pink2);font-style:normal}.copy p{max-width:470px;margin:0;color:#745a64;font-size:1.04rem}.hero .pill{margin-top:22px;min-height:47px;padding:0 20px;background:var(--ink)}
+.logo-mark{position:absolute;right:clamp(25px,9vw,115px);bottom:30px;width:clamp(112px,17vw,170px);filter:drop-shadow(0 6px 12px #9d42601a)}
+.trust{width:min(1000px,calc(100% - 30px));margin:16px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.trust div{padding:9px;color:#765d66;text-align:center;font-size:.8rem;font-weight:650}.trust span{display:inline-grid;place-items:center;width:27px;height:27px;margin-right:6px;border-radius:50%;background:#ffe5ed;color:var(--pink2)}
+main{width:min(1120px,calc(100% - 30px));margin:auto}.section{padding:58px 0 65px;scroll-margin-top:85px}.section-top{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px}.kicker{color:var(--pink2);font-size:.72rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase}h2{margin:5px 0 0;font:700 clamp(1.9rem,4vw,2.7rem)/1.05 Georgia,serif;letter-spacing:-.04em}.count{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.tools{display:none;gap:12px;flex-direction:column;margin-bottom:20px}.tools.show{display:flex}.search{width:100%;min-height:50px;padding:0 16px 0 44px;border:1px solid var(--line);border-radius:15px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%239c7d88' stroke-width='1.8'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") no-repeat 15px center;outline:none}.search:focus{border-color:#e98aaa;box-shadow:0 0 0 4px #e85f8b1f}.filters{display:flex;gap:8px;overflow-x:auto;padding:1px 1px 7px;scrollbar-width:thin}.filter{flex:0 0 auto;min-height:37px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:white;color:#765d66;font-size:.8rem;font-weight:750;cursor:pointer}.filter[aria-pressed=true]{border-color:var(--pink);background:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid #f1e0e6;border-radius:19px;background:white;box-shadow:0 5px 20px #6f2c470b}.photo{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:1;background:linear-gradient(145deg,#fff1f5,#fce1e9)}.photo img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}.fallback{color:#cd6489;font-size:3rem}.tag{position:absolute;top:10px;left:10px;padding:5px 9px;border-radius:99px;background:#ffffffed;color:#a53d65;font-size:.68rem;font-weight:850}.info{display:flex;flex:1;flex-direction:column;padding:14px}.cat{margin-bottom:5px;color:var(--pink2);font-size:.67rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.info h3{margin:0;font-size:.96rem;line-height:1.25}.info p{margin:8px 0 14px;color:var(--muted);font-size:.8rem;line-height:1.45}.buy{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin-top:auto;padding:8px;border-radius:12px;background:var(--pink);color:white;text-align:center;text-decoration:none;font-size:.83rem;font-weight:850}.buy:hover{background:var(--pink2)}
+.empty{padding:42px 22px;border:1px dashed #e8bdcc;border-radius:23px;background:linear-gradient(135deg,#fff8fa,#fff0f4);text-align:center}.heart{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 13px;border-radius:50%;background:white;color:var(--pink);font-size:2rem;box-shadow:0 5px 18px #6f2c4712}.empty h3{margin:0 0 7px;font:700 1.45rem Georgia,serif}.empty p{max-width:420px;margin:auto;color:var(--muted);font-size:.9rem}.no-results{display:none;padding:26px;text-align:center;color:var(--muted);border:1px solid var(--line);border-radius:15px;background:#fff}.no-results.show{display:block}
+.about{display:flex;align-items:center;gap:17px;margin:0 0 58px;padding:25px;border-radius:21px;background:#fff0f4}.about .heart{flex:0 0 55px;width:55px;height:55px;margin:0;font-size:1.5rem}.about h3{margin:0 0 4px;font:700 1.2rem Georgia,serif}.about p{margin:0;color:var(--muted);font-size:.86rem}
+footer{border-top:1px solid var(--line);background:#fff5f7}.foot{width:min(1120px,calc(100% - 30px));margin:auto;padding:25px 0 28px;display:flex;align-items:center;justify-content:space-between;gap:18px}.footbrand{display:flex;align-items:center;gap:9px;font:700 1rem Georgia,serif}.footbrand img{width:38px;height:38px;border-radius:50%}.disclosure{max-width:600px;color:#826d75;font-size:.7rem;text-align:right}.disclosure strong{color:#634b55}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.logo-mark{right:5%}}
+@media(max-width:650px){.top{font-size:.69rem}.head{width:calc(100% - 22px);min-height:65px}.brand img{width:45px;height:45px}.brand b{font-size:.94rem}.brand small{font-size:.55rem}.pill{min-height:38px;padding:0 12px;font-size:.75rem}.hero-wrap{padding:14px 10px 0}.hero{min-height:0;padding:30px 22px 33px;border-radius:23px}.hero h1{max-width:390px;font-size:clamp(2.1rem,10vw,3.15rem)}.copy p{max-width:340px;font-size:.92rem}.logo-mark{display:none}.trust{width:calc(100% - 20px);grid-template-columns:1fr;gap:0;margin-top:9px}.trust div{text-align:left;padding:4px 7px;font-size:.76rem}.trust span{width:24px;height:24px}main{width:calc(100% - 22px)}.section{padding:44px 0 48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.info{padding:11px}.info h3{font-size:.88rem}.info p{font-size:.75rem;margin:7px 0 11px}.buy{min-height:42px;font-size:.77rem}.section-top{align-items:end}.count{font-size:.72rem}.about{padding:18px;gap:12px;margin-bottom:42px}.about .heart{flex-basis:44px;width:44px;height:44px}.foot{flex-direction:column;align-items:flex-start}.disclosure{text-align:left}.footbrand{font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top">♡ Una selección de pequeños imprescindibles para el día a día ♡</div>
+<header><div class="head">
+<a class="brand" href="#inicio"><img src="assets/logo.svg" alt="Nuestros Imprescindibles"><span><b>Nuestros Imprescindibles</b><small>Pequeños hallazgos · Grandes favoritos</small></span></a>
+<a class="pill" href="#productos">Ver productos ♡</a>
+</div></header>
+<div class="hero-wrap" id="inicio"><section class="hero"><div class="copy">
+<span class="eyebrow">✦ Bienvenida a nuestra selección</span>
+<h1>Cosas bonitas que hacen tu día <em>más fácil.</em></h1>
+<p>Descubre productos prácticos, detalles especiales e ideas que merece la pena tener siempre a mano.</p>
+<a class="pill" href="#productos">Descubrir imprescindibles →</a>
+</div><img class="logo-mark" src="assets/logo.svg" alt=""></section></div>
+<div class="trust"><div><span>♡</span>Selección cuidada</div><div><span>✧</span>Ideas para cada día</div><div><span>↗</span>Compra segura en Amazon</div></div>
+<main><section class="section" id="productos">
+<div class="section-top"><div><span class="kicker">La selección</span><h2>Nuestros favoritos</h2></div><span class="count" id="count"></span></div>
+<div class="tools" id="tools"><input class="search" id="search" type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos"><div class="filters" id="filters"></div></div>
+<div class="grid" id="grid"></div>
+<div class="no-results" id="no-results">No hemos encontrado productos con esa búsqueda. Prueba con otra palabra. ♡</div>
+<div class="empty" id="empty"><div class="heart">♡</div><h3>Estamos preparando algo bonito</h3><p>Muy pronto encontrarás aquí nuestra selección de productos favoritos. Vuelve a visitarnos. ✨</p></div>
+</section>
+<section class="about"><div class="heart">♡</div><div><h3>Imprescindibles de verdad</h3><p>Compartimos ideas y productos que pueden hacerte la vida un poquito más fácil. Explora, encuentra tu favorito y consulta todos los detalles en Amazon.</p></div></section>
+</main>
+<footer><div class="foot"><div class="footbrand"><img src="assets/logo.svg" alt="">Nuestros Imprescindibles</div><div class="disclosure"><strong>Transparencia:</strong> En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. Algunos enlaces son enlaces de afiliado. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti.<br><span id="year"></span> · Nuestros Imprescindibles</div></div></footer>
+<script src="productos.js"></script>
+<script>
+(()=>{'use strict';
+const products=Array.isArray(window.PRODUCTS)?window.PRODUCTS:[];
+const grid=document.getElementById('grid'),tools=document.getElementById('tools'),filters=document.getElementById('filters'),search=document.getElementById('search'),empty=document.getElementById('empty'),noResults=document.getElementById('no-results'),count=document.getElementById('count');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=v=>{try{const u=new URL(v);return u.protocol==='https:'?u.href:'#'}catch{return '#'}};
+const items=products.filter(p=>p&&p.name&&p.url&&link(p.url)!=='#');
+let category='Todos';
+function drawFilters(){const cats=['Todos',...new Set(items.map(p=>String(p.category||'Otros').trim()))];filters.innerHTML=cats.map(c=>'<button class="filter" type="button" data-cat="'+esc(c)+'" aria-pressed="'+(c===category)+'">'+esc(c)+'</button>').join('');filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.cat;drawFilters();drawProducts()}))}
+function card(p){const name=esc(p.name),url=esc(link(p.url)),tag=p.tag?'<span class="tag">'+esc(p.tag)+'</span>':'';const img=p.image?'<img src="'+esc(p.image)+'" alt="'+name+'" loading="lazy" onerror="this.remove();this.parentElement.querySelector(\'.fallback\').hidden=false">':'';return '<article class="card"><div class="photo">'+img+'<span class="fallback" '+(p.image?'hidden':'')+'>♡</span>'+tag+'</div><div class="info"><span class="cat">'+esc(p.category||'Imprescindibles')+'</span><h3>'+name+'</h3><p>'+esc(p.description||'Descubre todos los detalles de este producto.')+'</p><a class="buy" href="'+url+'" target="_blank" rel="sponsored nofollow noopener">Ver en Amazon ↗</a></div></article>'}
+function drawProducts(){const q=search.value.trim().toLocaleLowerCase('es');const shown=items.filter(p=>(category==='Todos'||(p.category||'Otros')===category)&&[p.name,p.description,p.category].join(' ').toLocaleLowerCase('es').includes(q));grid.innerHTML=shown.map(card).join('');count.textContent=shown.length+' '+(shown.length===1?'producto':'productos');noResults.classList.toggle('show',items.length>0&&shown.length===0)}
+document.getElementById('year').textContent=new Date().getFullYear();
+if(items.length){empty.hidden=true;tools.classList.add('show');drawFilters();drawProducts();search.addEventListener('input',drawProducts)}else{empty.hidden=false;tools.hidden=true;count.textContent=''}
+})();
+</script>
+</body></html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 408">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff5f7"/><stop offset="1" stop-color="#ffe2eb"/></linearGradient><linearGradient id="bag" x2="0" y2="1"><stop stop-color="#ff9fbd"/><stop offset="1" stop-color="#f16f9a"/></linearGradient></defs>
+<circle cx="204" cy="204" r="196" fill="url(#bg)" stroke="#f08eae" stroke-width="7"/>
+<path d="M92 178c-19-34-4-58 11-68 5 25 25 38 14 57" fill="none" stroke="#a51b4e" stroke-width="4" stroke-linecap="round"/>
+<path d="M304 98c18 12 23 30 18 47" fill="none" stroke="#f080a2" stroke-width="4" stroke-linecap="round"/>
+<path d="M147 104c0-30 20-49 57-49s57 19 57 49" fill="none" stroke="#39262e" stroke-width="10" stroke-linecap="round"/>
+<path d="M118 106h174l20 127H98z" fill="url(#bag)" stroke="#39262e" stroke-width="9" stroke-linejoin="round"/>
+<path d="M204 140c-17-23-44-4-28 15l28 26 28-26c16-19-11-38-28-15z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M83 253c66 36 175 32 252-17" fill="none" stroke="#df5f8c" stroke-width="11" stroke-linecap="round"/>
+<path d="M315 122l9-29m23 44 24-11" stroke="#39262e" stroke-width="8" stroke-linecap="round"/>
+<path d="M54 181l6-14 6 14 14 6-14 6-6 14-6-14-14-6zM340 258l6-14 6 14 14 6-14 6-6 14-6-14-14-6z" fill="#f3a5bc"/>
+<path d="M346 181c-18-28-47-8-30 14l30 28 30-28c17-22-12-42-30-14z" fill="none" stroke="#9e1649" stroke-width="4"/>
+<text x="204" y="286" text-anchor="middle" fill="#23181d" font-family="Georgia,serif" font-size="39" font-style="italic" font-weight="bold">Nuestros</text>
+<text x="204" y="329" text-anchor="middle" fill="#23181d" font-family="Georgia,serif" font-size="36" font-style="italic" font-weight="bold">Imprescindibles</text>
+<path d="M112 350h67m41 0h67" stroke="#e85f8b" stroke-width="5" stroke-linecap="round"/>
+<path d="M204 344c-13-17-31-2-19 10l19 18 19-18c12-12-6-27-19-10z" fill="#ed6d97"/>
+</svg>
