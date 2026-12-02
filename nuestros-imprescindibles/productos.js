@@ -15,4 +15,11 @@ window.PRODUCTS = [
     url: "https://link.amazon/B07CNYXeZ",
     tag: "Nuevo"
   }
-];
+,
+  {
+    name: "Imprescindible 3",
+    category: "Novedades",
+    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
+    url: "https://link.amazon/B04qBjINk",
+    tag: "Nuevo"
+  }];
