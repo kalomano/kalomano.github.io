@@ -34,6 +34,29 @@ footer{border-top:1px solid var(--line);background:#fff5f7}.foot{width:min(1120p
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.logo-mark{right:5%}}
 @media(max-width:650px){.top{font-size:.69rem}.head{width:calc(100% - 22px);min-height:65px}.brand img{width:45px;height:45px}.brand b{font-size:.94rem}.brand small{font-size:.55rem}.pill{min-height:38px;padding:0 12px;font-size:.75rem}.hero-wrap{padding:14px 10px 0}.hero{min-height:0;padding:30px 22px 33px;border-radius:23px}.hero h1{max-width:390px;font-size:clamp(2.1rem,10vw,3.15rem)}.copy p{max-width:340px;font-size:.92rem}.logo-mark{display:none}.trust{width:calc(100% - 20px);grid-template-columns:1fr;gap:0;margin-top:9px}.trust div{text-align:left;padding:4px 7px;font-size:.76rem}.trust span{width:24px;height:24px}main{width:calc(100% - 22px)}.section{padding:44px 0 48px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.info{padding:11px}.info h3{font-size:.88rem}.info p{font-size:.75rem;margin:7px 0 11px}.buy{min-height:42px;font-size:.77rem}.section-top{align-items:end}.count{font-size:.72rem}.about{padding:18px;gap:12px;margin-bottom:42px}.about .heart{flex-basis:44px;width:44px;height:44px}.foot{flex-direction:column;align-items:flex-start}.disclosure{text-align:left}.footbrand{font-size:.92rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.newest-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:25px 0 15px}
+.newest-title h3{margin:5px 0 0;font:700 clamp(1.45rem,3vw,2rem)/1.05 Georgia,serif;letter-spacing:-.035em}
+.newest-note{color:var(--pink2);font-size:.76rem;font-weight:750}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.featured-grid .card{border:1.5px solid #efb7c9;box-shadow:0 12px 30px rgba(111,44,71,.12)}
+.featured-grid .photo{aspect-ratio:5/4;background:linear-gradient(145deg,#fff0f5,#fbdde7)}
+.featured-grid .info{padding:17px}
+.featured-grid .info h3{font-size:1.04rem}
+.featured-grid .tag{background:#fff;color:#b43d69;box-shadow:0 2px 8px #6f2c4714}
+.archive{margin-top:37px}
+.archive[hidden]{display:none}
+.archive-title{border-top:1px solid var(--line);padding-top:27px}
+.featured-grid .fallback{font-size:3.5rem}
+@media(max-width:650px){
+ .newest-title{margin:21px 0 12px;align-items:end}
+ .newest-title h3{font-size:1.45rem}
+ .newest-note{max-width:105px;text-align:right;font-size:.68rem}
+ .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .featured-grid .info{padding:11px}
+ .featured-grid .info h3{font-size:.88rem}
+ .archive{margin-top:28px}
+}
 </style>
 </head>
 <body>
@@ -52,7 +75,9 @@ footer{border-top:1px solid var(--line);background:#fff5f7}.foot{width:min(1120p
 <main><section class="section" id="productos">
 <div class="section-top"><div><span class="kicker">La selección</span><h2>Nuestros favoritos</h2></div><span class="count" id="count"></span></div>
 <div class="tools" id="tools"><input class="search" id="search" type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos"><div class="filters" id="filters"></div></div>
-<div class="grid" id="grid"></div>
+<div class="newest-title"><div><span class="kicker">Recién llegados</span><h3>Los últimos imprescindibles</h3></div><span class="newest-note">Los más nuevos, primero ♡</span></div>
+<div class="grid featured-grid" id="featured-grid"></div>
+<div class="archive" id="archive"><div class="newest-title archive-title"><div><span class="kicker">Más para descubrir</span><h3>El resto de favoritos</h3></div></div><div class="grid" id="grid"></div></div>
 <div class="no-results" id="no-results">No hemos encontrado productos con esa búsqueda. Prueba con otra palabra. ♡</div>
 <div class="empty" id="empty"><div class="heart">♡</div><h3>Estamos preparando algo bonito</h3><p>Muy pronto encontrarás aquí nuestra selección de productos favoritos. Vuelve a visitarnos. ✨</p></div>
 </section>
@@ -63,14 +88,14 @@ footer{border-top:1px solid var(--line);background:#fff5f7}.foot{width:min(1120p
 <script>
 (()=>{'use strict';
 const products=Array.isArray(window.PRODUCTS)?window.PRODUCTS:[];
-const grid=document.getElementById('grid'),tools=document.getElementById('tools'),filters=document.getElementById('filters'),search=document.getElementById('search'),empty=document.getElementById('empty'),noResults=document.getElementById('no-results'),count=document.getElementById('count');
+const grid=document.getElementById('grid'),featuredGrid=document.getElementById('featured-grid'),archive=document.getElementById('archive'),tools=document.getElementById('tools'),filters=document.getElementById('filters'),search=document.getElementById('search'),empty=document.getElementById('empty'),noResults=document.getElementById('no-results'),count=document.getElementById('count');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=v=>{try{const u=new URL(v);return u.protocol==='https:'?u.href:'#'}catch{return '#'}};
-const items=products.filter(p=>p&&p.name&&p.url&&link(p.url)!=='#');
+const items=products.map((p,i)=>({...p,_added:Date.parse(p.addedAt)||i})).filter(p=>p&&p.name&&p.url&&link(p.url)!=='#').sort((a,b)=>b._added-a._added);
 let category='Todos';
 function drawFilters(){const cats=['Todos',...new Set(items.map(p=>String(p.category||'Otros').trim()))];filters.innerHTML=cats.map(c=>'<button class="filter" type="button" data-cat="'+esc(c)+'" aria-pressed="'+(c===category)+'">'+esc(c)+'</button>').join('');filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.cat;drawFilters();drawProducts()}))}
 function card(p){const name=esc(p.name),url=esc(link(p.url)),tag=p.tag?'<span class="tag">'+esc(p.tag)+'</span>':'';const img=p.image?'<img src="'+esc(p.image)+'" alt="'+name+'" loading="lazy" onerror="this.remove();this.nextElementSibling.hidden=false">':'';return '<article class="card"><div class="photo">'+img+'<span class="fallback" '+(p.image?'hidden':'')+'>♡</span>'+tag+'</div><div class="info"><span class="cat">'+esc(p.category||'Imprescindibles')+'</span><h3>'+name+'</h3><p>'+esc(p.description||'Descubre todos los detalles de este producto.')+'</p><a class="buy" href="'+url+'" target="_blank" rel="sponsored nofollow noopener">Ver en Amazon ↗</a></div></article>'}
-function drawProducts(){const q=search.value.trim().toLocaleLowerCase('es');const shown=items.filter(p=>(category==='Todos'||(p.category||'Otros')===category)&&[p.name,p.description,p.category].join(' ').toLocaleLowerCase('es').includes(q));grid.innerHTML=shown.map(card).join('');count.textContent=shown.length+' '+(shown.length===1?'producto':'productos');noResults.classList.toggle('show',items.length>0&&shown.length===0)}
+function drawProducts(){const q=search.value.trim().toLocaleLowerCase('es');const shown=items.filter(p=>(category==='Todos'||(p.category||'Otros')===category)&&[p.name,p.description,p.category].join(' ').toLocaleLowerCase('es').includes(q));const newest=shown.slice(0,3),older=shown.slice(3);featuredGrid.innerHTML=newest.map(card).join('');grid.innerHTML=older.map(card).join('');archive.hidden=older.length===0;count.textContent=shown.length+' '+(shown.length===1?'producto':'productos');noResults.classList.toggle('show',items.length>0&&shown.length===0)}
 document.getElementById('year').textContent=new Date().getFullYear();
 if(items.length){empty.hidden=true;tools.classList.add('show');drawFilters();drawProducts();search.addEventListener('input',drawProducts)}else{empty.hidden=false;tools.hidden=true;count.textContent=''}
 })();
