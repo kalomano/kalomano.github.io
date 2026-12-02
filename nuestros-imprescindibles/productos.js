@@ -1,6 +1,6 @@
 /* Catálogo de Nuestros Imprescindibles.
-   Los 3 productos más recientes se muestran destacados y ordenados de izquierda a derecha,
-   del más reciente al más antiguo. */
+   Son las tres fichas facilitadas por el propietario.
+   Se ordenan por fecha: el último añadido aparece a la izquierda. */
 window.PRODUCTS = [
   {
     name: "Revlon Professional UniqOne All in One 150 ml",
@@ -28,29 +28,5 @@ window.PRODUCTS = [
     image: "https://finalchoice.com.pk/cdn/shop/files/Maybelline-InstantAgeRewindEraserDarkCirclesTreatmentConcealer-122Sand.webp?v=1741088888",
     tag: "Recién añadido",
     addedAt: "2026-12-02T10:46:01+01:00"
-  },
-  {
-    name: "Producto recomendado anterior 3",
-    category: "Novedades",
-    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
-    url: "https://link.amazon/B04qBjINk",
-    tag: "Anterior",
-    addedAt: "2026-12-02T10:21:09+01:00"
-  },
-  {
-    name: "Producto recomendado anterior 2",
-    category: "Novedades",
-    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
-    url: "https://link.amazon/B07CNYXeZ",
-    tag: "Anterior",
-    addedAt: "2026-12-02T10:16:35.500+01:00"
-  },
-  {
-    name: "Producto recomendado anterior 1",
-    category: "Novedades",
-    description: "Descubre este producto y consulta todos sus detalles en Amazon.",
-    url: "https://link.amazon/B00QiE6j1",
-    tag: "Anterior",
-    addedAt: "2026-12-02T10:16:35+01:00"
   }
 ];
