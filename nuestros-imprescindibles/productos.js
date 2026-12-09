@@ -2,6 +2,15 @@
    El orden de la lista sigue el criterio más reciente primero. */
 window.PRODUCTS = [
   {
+    "name": "La Roche-Posay · Effaclar Duo+M Parches Anti-Granos Hidrocoloides · 22 unidades",
+    "category": "Belleza",
+    "description": "Pack de 22 parches hidrocoloides (12 pequeños y 10 medianos) que ayudan a absorber impurezas y exceso de sebo, protegen las imperfecciones y son discretos incluso bajo el maquillaje.",
+    "url": "https://www.amazon.es/dp/B0DLWYZ98W?&linkCode=ll2&tag=radardecapric-21&linkId=eee565c54dbb7459951f0dde0b073845&gaOptInStatus=true&ref_=as_li_ss_tl",
+    "image": "https://m.media-amazon.com/images/P/B0DLWYZ98W.30._SCLZZZZZZZ_SX500_.jpg",
+    "tag": "Recién añadido",
+    "addedAt": "2026-12-09T12:42:00+01:00"
+  },
+  {
     "name": "Revlon Professional Uniq One All In One · Spray 150 ml",
     "category": "Cabello",
     "description": "Tratamiento capilar sin aclarado en spray con 10 beneficios: ayuda a desenredar, controlar el encrespamiento y proteger del calor.",
