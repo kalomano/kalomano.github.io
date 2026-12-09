@@ -2,6 +2,13 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // The existing GitHub Pages home remains available; this domain opens the storefront.
+    if (location.hostname === "nuestrosimprescindibles.es" ||
+        location.hostname === "www.nuestrosimprescindibles.es") {
+      location.replace("https://nuestrosimprescindibles.es/nuestros-imprescindibles/");
+    }
+  </script>
   <title>Estudiar</title>
   <style>
     body {
