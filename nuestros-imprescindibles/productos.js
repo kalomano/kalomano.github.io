@@ -2,6 +2,24 @@
    El orden de la lista sigue el criterio más reciente primero. */
 window.PRODUCTS = [
   {
+    "name": "CND SolarOil · Aceite nutritivo para uñas y cutículas · 15 ml",
+    "category": "Belleza",
+    "description": "Aceite acondicionador con jojoba, vitamina E, salvado de arroz y almendra dulce. Hidrata y suaviza las cutículas y ayuda a mantener las uñas flexibles y resistentes.",
+    "url": "https://www.amazon.es/dp/B007NPX4LM?th=1&linkCode=ll2&tag=radardecapric-21&linkId=57bb4ec1c11097544eeb8e92fb41a957&gaOptInStatus=true&ref_=as_li_ss_tl",
+    "image": "https://distcdn.nicehair.dk/products/69133/cnd-solaroil-nail-care-15-ml-1608109818.jpg",
+    "tag": "Recién añadido",
+    "addedAt": "2026-12-10T16:49:02+01:00"
+  },
+  {
+    "name": "Laicky · Pack de 3 toallas turbante de microfibra para el pelo",
+    "category": "Cabello",
+    "description": "Tres toallas turbante de microfibra suave y absorbente para envolver el cabello después de la ducha. Ligeras, reutilizables y de secado rápido.",
+    "url": "https://www.amazon.es/dp/B09N37BY6R?th=1&linkCode=ll2&tag=radardecapric-21&linkId=1dc726760d828153f9eb20f8c5d2c119&gaOptInStatus=true&ref_=as_li_ss_tl",
+    "image": "https://i.ebayimg.com/images/g/FqgAAeSwxqdozE21/s-l1200.jpg",
+    "tag": "Recién añadido",
+    "addedAt": "2026-12-10T16:49:01+01:00"
+  },
+  {
     "name": "La Roche-Posay · Effaclar Duo+M Parches Anti-Granos Hidrocoloides · 22 unidades",
     "category": "Belleza",
     "description": "Pack de 22 parches hidrocoloides (12 pequeños y 10 medianos) que ayudan a absorber impurezas y exceso de sebo, protegen las imperfecciones y son discretos incluso bajo el maquillaje.",
