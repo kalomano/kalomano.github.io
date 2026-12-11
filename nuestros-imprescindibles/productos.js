@@ -2,6 +2,15 @@
    El orden de la lista sigue el criterio más reciente primero. */
 window.PRODUCTS = [
   {
+    "name": "BIODANCE · Bio-Collagen Real Deep Mask · Pack de 4 mascarillas",
+    "category": "Belleza",
+    "description": "Pack de 4 mascarillas faciales de hidrogel con colágeno de bajo peso molecular, ácido hialurónico y niacinamida. Aportan hidratación y ayudan a mejorar el aspecto de la elasticidad y la luminosidad de la piel. Se pueden dejar actuar 3-4 horas o durante la noche.",
+    "url": "https://www.amazon.es/dp/B0B2RM68G2?th=1&linkCode=ll2&tag=radardecapric-21&linkId=4f4f84180643141f0ab44ae323cce9bb&gaOptInStatus=true&ref_=as_li_ss_tl",
+    "image": "https://cdn.kindlife.in/images/detailed/230/Gemini_Generated_Image_ydo0edydo0edydo0.png?t=1781761627",
+    "tag": "Recién añadido",
+    "addedAt": "2026-12-11T14:40:00+01:00"
+  },
+  {
     "name": "CND SolarOil · Aceite nutritivo para uñas y cutículas · 15 ml",
     "category": "Belleza",
     "description": "Aceite acondicionador con jojoba, vitamina E, salvado de arroz y almendra dulce. Hidrata y suaviza las cutículas y ayuda a mantener las uñas flexibles y resistentes.",
