@@ -2,6 +2,15 @@
    El orden de la lista sigue el criterio más reciente primero. */
 window.PRODUCTS = [
   {
+    "name": "Perspirex Original · Antitranspirante roll-on · 20 ml",
+    "category": "Belleza",
+    "description": "Antitranspirante sin perfume de alta eficacia que ayuda a controlar el sudor y el mal olor. Ofrece protección prolongada de 3 a 5 días por aplicación y se utiliza por la noche sobre la piel limpia y completamente seca.",
+    "url": "https://www.amazon.es/dp/B08829RTWL?th=1&linkCode=ll2&tag=radardecapric-21&linkId=b98b0aa38fe5ea027173ca5ab68d0a69&gaOptInStatus=true&ref_=as_li_ss_tl",
+    "image": "https://www.farmaciauniversal24h.com/790-medium_default/perspirex-antitranspirante-original-roll-on-20ml.jpg",
+    "tag": "Recién añadido",
+    "addedAt": "2026-12-11T14:40:00+01:00"
+  },
+  {
     "name": "BIODANCE · Bio-Collagen Real Deep Mask · Pack de 4 mascarillas",
     "category": "Belleza",
     "description": "Pack de 4 mascarillas faciales de hidrogel con colágeno de bajo peso molecular, ácido hialurónico y niacinamida. Aportan hidratación y ayudan a mejorar el aspecto de la elasticidad y la luminosidad de la piel. Se pueden dejar actuar 3-4 horas o durante la noche.",
